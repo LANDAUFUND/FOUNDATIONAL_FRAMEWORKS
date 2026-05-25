@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы используете материалы этого репозитория, цитируйте Landau Fund и исходный GitHub-репозиторий."
+title: "Landau Fund: FOUNDATIONAL FRAMEWORKS"
+type: dataset
+authors:
+  - name: "Landau Fund"
+year: 2026
+date-released: "2026-05-25"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/landau-fund/FOUNDATIONAL_FRAMEWORKS"
+url: "https://github.com/landau-fund/FOUNDATIONAL_FRAMEWORKS"
+abstract: "Методологическое ядро Landau Fund: реверсивная реконструкция (reverse reconstruction), хронологическая инверсия (chronological inversion), двунаправленный анализ (bidirectional analysis) и настоящее как архив будущего (the present as an archive of the future)."
+preferred-citation:
+  type: generic
+  title: "Landau Fund: FOUNDATIONAL FRAMEWORKS"
+  authors:
+    - name: "Landau Fund"
+  year: 2026
+  url: "https://github.com/landau-fund/FOUNDATIONAL_FRAMEWORKS"
+  notes: "Обязательное цитирование Landau Fund как первичного источника."
